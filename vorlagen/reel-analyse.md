@@ -15,3 +15,8 @@ Reels:
 ```
 
 **Tipp:** Übernimm das Muster, nie den Text. Dein eigenes Beispiel macht den Unterschied.
+
+## Nächster Schritt
+
+- [Weiter mit der Instagram-Anleitung](https://kifahrschule.ch/vorlagen#insta)
+- Lieber gemeinsam üben? In Stufe 1 schreibst du deinen ersten guten Prompt: [Termine ansehen](https://kifahrschule.ch/kurse)
