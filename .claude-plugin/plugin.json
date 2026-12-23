@@ -1,1 +1,9 @@
-{"name":"ki-fahrschule","version":"1.0.0","description":"Fünf deutsche Claude-Skills für den KMU-Alltag","author":{"name":"KI-Fahrschule"},"homepage":"https://kifahrschule.ch"}
+{
+  "name": "ki-fahrschule",
+  "version": "1.1.0",
+  "description": "Elf deutsche Claude-Skills für Instagram und den KMU-Alltag",
+  "author": {
+    "name": "KI-Fahrschule"
+  },
+  "homepage": "https://kifahrschule.ch"
+}

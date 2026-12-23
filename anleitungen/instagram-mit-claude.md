@@ -18,6 +18,10 @@ Qualität: Der erste Satz nennt das Problem. Kurze Sätze, keine Übertreibung, 
 
 4. Lies das Skript laut vor. Was du so nie sagen würdest, änderst du.
 
+## Mit den deutschen Skills der KI-Fahrschule
+
+Sieben eigene Skills begleiten dich vom Profil bis zur Auswertung. Den [ganzen Ablauf](../README.md#so-läuft-es-ab-von-der-idee-zur-anfrage) und die [Einrichtung](../README.md#einrichten) findest du auf der Startseite.
+
 ## Das Paket aus dem Reel: 13 Instagram-Skills
 
 Das im Reel gezeigte Paket stammt **nicht von der KI-Fahrschule**. Es ist ein freies, englischsprachiges Projekt von Jake Schincariol:

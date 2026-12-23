@@ -1,1 +1,14 @@
-{"name":"ki-fahrschule-vorlagen","description":"Claude-Skills der KI-Fahrschule für den KMU-Alltag","owner":{"name":"KI-Fahrschule"},"plugins":[{"name":"ki-fahrschule","source":"./","description":"Auftrag klären, Reels auswerten, Datenampel, Kalender-Check und Offerten-Check"}]}
+{
+  "name": "ki-fahrschule-vorlagen",
+  "description": "Claude-Skills der KI-Fahrschule für Instagram und den KMU-Alltag",
+  "owner": {
+    "name": "KI-Fahrschule"
+  },
+  "plugins": [
+    {
+      "name": "ki-fahrschule",
+      "source": "./",
+      "description": "Sieben Skills für Instagram und vier für den KMU-Alltag"
+    }
+  ]
+}
