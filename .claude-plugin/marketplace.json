@@ -1,0 +1,1 @@
+{"name":"ki-fahrschule-vorlagen","description":"Claude-Skills der KI-Fahrschule für den KMU-Alltag","owner":{"name":"KI-Fahrschule"},"plugins":[{"name":"ki-fahrschule","source":"./","description":"Auftrag klären, Reels auswerten, Datenampel, Kalender-Check und Offerten-Check"}]}
