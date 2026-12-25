@@ -1,6 +1,6 @@
 # KI-Fahrschule: Vorlagen und Claude-Skills für den KMU-Alltag
 
-Elf Claude-Skills, fertige Prompts und Checklisten auf Deutsch. Kostenlos und sofort einsetzbar.
+Dreizehn Claude-Skills, fertige Prompts und Checklisten auf Deutsch. Kostenlos und sofort einsetzbar.
 Von Antonio Maiolo, [KI-Fahrschule](https://kifahrschule.ch).
 
 **Inhalt:** [Stichwort aus dem Reel](#dein-stichwort-aus-dem-reel) · [Ablauf](#so-läuft-es-ab-von-der-idee-zur-anfrage) · [Alle Skills](#alle-skills) · [Einrichten](#einrichten) · [Kurse](#selbst-anwenden-statt-nur-lesen) · [Regeln](#sicher-arbeiten) · [Fragen](#häufige-fragen)
@@ -68,6 +68,13 @@ Ein Skill ist eine gespeicherte Arbeitsanleitung. Du erklärst eine Aufgabe einm
 | [kalender-check](skills/kalender-check/SKILL.md) | «Prüfe diese Termine auf Konflikte: [Termine]» |
 | [offerten-check](skills/offerten-check/SKILL.md) | «Was fehlt in dieser Anfrage? [Text ohne Namen]» |
 
+### Marketing
+
+| Skill | So fragst du |
+| --- | --- |
+| [website-check](skills/website-check/SKILL.md) | «Prüfe meine Startseite: [Link oder Text]. Ich will mehr Anfragen.» |
+| [linkedin-beitrag](skills/linkedin-beitrag/SKILL.md) | «Mach aus dieser Kundenfrage einen Beitrag: [Frage und deine Antwort]» |
+
 ## Einrichten
 
 ### Variante A: ohne Installation
@@ -117,7 +124,7 @@ Nein. Die Skills schreiben und werten aus. Posten und antworten tust du selbst.
 Das kann niemand versprechen. Du sparst Vorarbeit und lernst aus deinen eigenen Zahlen.
 
 **Sind das die 13 Skills aus dem Reel?**
-Nein. Die elf Skills hier sind eigene Vorlagen der KI-Fahrschule. Das im Reel gezeigte englische Paket stammt von Jake Schincariol. In der [Instagram-Anleitung](anleitungen/instagram-mit-claude.md) steht, wie du es findest.
+Nein. Die dreizehn Skills hier sind eigene Vorlagen der KI-Fahrschule. Das im Reel gezeigte englische Paket stammt von Jake Schincariol. In der [Instagram-Anleitung](anleitungen/instagram-mit-claude.md) steht, wie du es findest.
 
 **Darf ich die Vorlagen anpassen?**
 Ja, für dich und in deinem Betrieb.
@@ -125,7 +132,7 @@ Ja, für dich und in deinem Betrieb.
 ## Was liegt wo?
 
 ```
-skills/        elf Claude-Skills, je ein Ordner
+skills/        dreizehn Claude-Skills, je ein Ordner
 vorlagen/      Prompts und PDFs zum Mitnehmen
 anleitungen/   Schritt-für-Schritt-Anleitungen
 ```
